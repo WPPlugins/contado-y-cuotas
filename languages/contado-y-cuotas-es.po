@@ -1,0 +1,161 @@
+# Copyright (C) 2026 Contado y Cuotas
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-12T18:21:54+00:00\n"
+"Project-Id-Version: Contado y Cuotas – Installment Prices and Bank Transfer Discount for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/contado-y-cuotas\n"
+"X-Domain: contado-y-cuotas\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Description of the plugin
+#: contado-y-cuotas.php:5
+msgid "Shows \"6 cuotas sin interés de $X\" and the bank transfer price under every product price, and applies the transfer discount automatically in the classic and block checkout."
+msgstr "Muestra \"6 cuotas sin interés de $X\" y el precio con transferencia debajo de cada precio, y aplica el descuento por transferencia automáticamente en el checkout clásico y en el de bloques."
+
+#. Author of the plugin
+#: contado-y-cuotas.php:10
+#: includes/class-contado-cuotas-settings.php:33
+msgid "Contado y Cuotas"
+msgstr "Contado y Cuotas"
+
+#: contado-y-cuotas.php:90
+msgid "Settings"
+msgstr "Ajustes"
+
+#. translators: Keep {count} and {amount}. Shown under the price, e.g. "6 interest-free installments of $1,000".
+#: includes/class-contado-cuotas-prices.php:27
+msgid "{count} interest-free installments of {amount}"
+msgstr "{count} cuotas sin interés de {amount}"
+
+#. translators: Keep {count} and {amount}.
+#: includes/class-contado-cuotas-prices.php:29
+msgid "{count} installments of {amount}"
+msgstr "{count} cuotas de {amount}"
+
+#. translators: Keep {price}. Shown under the price, e.g. "$9,000 with bank transfer".
+#: includes/class-contado-cuotas-prices.php:34
+msgid "{price} with bank transfer"
+msgstr "{price} con transferencia bancaria"
+
+#: includes/class-contado-cuotas-prices.php:35
+msgid "Bank transfer discount"
+msgstr "Descuento por transferencia"
+
+#: includes/class-contado-cuotas-settings.php:76
+msgid "Installments"
+msgstr "Cuotas"
+
+#: includes/class-contado-cuotas-settings.php:78
+msgid "Shows how much each installment costs under the product price."
+msgstr "Muestra cuánto cuesta cada cuota debajo del precio del producto."
+
+#: includes/class-contado-cuotas-settings.php:82
+msgid "Show installments"
+msgstr "Mostrar cuotas"
+
+#: includes/class-contado-cuotas-settings.php:88
+msgid "Number of installments"
+msgstr "Cantidad de cuotas"
+
+#: includes/class-contado-cuotas-settings.php:99
+msgid "Interest (%)"
+msgstr "Interés (%)"
+
+#: includes/class-contado-cuotas-settings.php:100
+msgid "Total surcharge added to the price when paying in installments. Use 0 for interest-free installments."
+msgstr "Recargo total que se suma al precio al pagar en cuotas. Con 0, las cuotas son sin interés."
+
+#: includes/class-contado-cuotas-settings.php:112
+msgid "Minimum installment amount"
+msgstr "Monto mínimo por cuota"
+
+#: includes/class-contado-cuotas-settings.php:113
+msgid "Fewer installments are shown when each one would be smaller than this amount. Use 0 for no minimum."
+msgstr "Si cada cuota quedara por debajo de este monto, se muestran menos cuotas. Con 0, no hay mínimo."
+
+#: includes/class-contado-cuotas-settings.php:124
+msgid "Text (interest-free)"
+msgstr "Texto (sin interés)"
+
+#. translators: Do not translate the placeholders in braces.
+#: includes/class-contado-cuotas-settings.php:126
+msgid "Placeholders: {count} number of installments, {amount} installment amount, {total} total."
+msgstr "Variables: {count} cantidad de cuotas, {amount} valor de cada cuota, {total} total."
+
+#: includes/class-contado-cuotas-settings.php:133
+msgid "Text (with interest)"
+msgstr "Texto (con interés)"
+
+#: includes/class-contado-cuotas-settings.php:134
+msgid "Used when the interest is above 0. Same placeholders."
+msgstr "Se usa cuando el interés es mayor a 0. Mismas variables."
+
+#: includes/class-contado-cuotas-settings.php:145
+msgid "Bank transfer price"
+msgstr "Precio con transferencia"
+
+#: includes/class-contado-cuotas-settings.php:147
+msgid "Shows the discounted price under the product price and applies the discount at checkout when the customer picks one of the selected payment methods."
+msgstr "Muestra el precio con descuento debajo del precio del producto y aplica el descuento en el checkout cuando el cliente elige uno de los medios de pago seleccionados."
+
+#: includes/class-contado-cuotas-settings.php:151
+msgid "Enable transfer discount"
+msgstr "Activar descuento por transferencia"
+
+#: includes/class-contado-cuotas-settings.php:157
+msgid "Discount (%)"
+msgstr "Descuento (%)"
+
+#: includes/class-contado-cuotas-settings.php:168
+msgid "Payment methods that get the discount"
+msgstr "Medios de pago con descuento"
+
+#: includes/class-contado-cuotas-settings.php:169
+msgid "Usually \"Direct bank transfer\". You can add others, such as cash on delivery."
+msgstr "Normalmente \"Transferencia bancaria directa\". También se pueden sumar otros, como el pago contra reembolso."
+
+#: includes/class-contado-cuotas-settings.php:178
+msgid "Text under the price"
+msgstr "Texto debajo del precio"
+
+#: includes/class-contado-cuotas-settings.php:179
+msgid "Placeholders: {price} discounted price, {percent} discount."
+msgstr "Variables: {price} precio con descuento, {percent} descuento."
+
+#: includes/class-contado-cuotas-settings.php:186
+msgid "Discount label at checkout"
+msgstr "Nombre del descuento en el checkout"
+
+#: includes/class-contado-cuotas-settings.php:193
+msgid "Discount shipping too"
+msgstr "Descontar también el envío"
+
+#: includes/class-contado-cuotas-settings.php:194
+msgid "Apply the percentage to the shipping cost as well as the products."
+msgstr "Aplicar el porcentaje también al costo de envío, además de los productos."
+
+#: includes/class-contado-cuotas-settings.php:204
+msgid "Where to show"
+msgstr "Dónde mostrar"
+
+#: includes/class-contado-cuotas-settings.php:209
+msgid "Show on"
+msgstr "Mostrar en"
+
+#: includes/class-contado-cuotas-settings.php:210
+msgid "Product pages"
+msgstr "Páginas de producto"
+
+#: includes/class-contado-cuotas-settings.php:217
+msgid "Shop, category and other product lists"
+msgstr "Tienda, categorías y otros listados de productos"
+

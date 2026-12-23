@@ -1,0 +1,28 @@
+.contado-cuotas {
+	display: block;
+	margin-top: 0.4em;
+	font-size: var(--contado-cuotas-font-size, 14px);
+	font-weight: 400;
+	line-height: 1.5;
+	letter-spacing: normal;
+	text-transform: none;
+}
+
+.contado-cuotas .contado-cuotas-line {
+	display: block;
+}
+
+.contado-cuotas .contado-cuotas-line .woocommerce-Price-amount.amount {
+	font-size: inherit;
+	font-weight: 600;
+	color: inherit;
+}
+
+.contado-cuotas .contado-cuotas-transfer {
+	color: var(--contado-cuotas-transfer-color, #1a7f37);
+}
+
+ins .contado-cuotas,
+del .contado-cuotas {
+	text-decoration: none;
+}

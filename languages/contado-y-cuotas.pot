@@ -1,0 +1,163 @@
+# Copyright (C) 2026 Contado y Cuotas
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-12T19:11:09+00:00\n"
+"Project-Id-Version: Contado y Cuotas – Installment Prices and Bank Transfer Discount for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/contado-y-cuotas\n"
+"X-Domain: contado-y-cuotas\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: contado-y-cuotas.php:3
+msgid "Contado y Cuotas – Installment Prices and Bank Transfer Discount for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: contado-y-cuotas.php:4
+msgid "Shows \"6 cuotas sin interés de $X\" and the bank transfer price under every product price, and applies the transfer discount automatically in the classic and block checkout."
+msgstr ""
+
+#. Author of the plugin
+#: contado-y-cuotas.php:9
+#: includes/class-contado-cuotas-settings.php:33
+msgid "Contado y Cuotas"
+msgstr ""
+
+#: contado-y-cuotas.php:88
+msgid "Settings"
+msgstr ""
+
+#. translators: Keep {count} and {amount}. Shown under the price, e.g. "6 interest-free installments of $1,000".
+#: includes/class-contado-cuotas-prices.php:27
+msgid "{count} interest-free installments of {amount}"
+msgstr ""
+
+#. translators: Keep {count} and {amount}.
+#: includes/class-contado-cuotas-prices.php:29
+msgid "{count} installments of {amount}"
+msgstr ""
+
+#. translators: Keep {price}. Shown under the price, e.g. "$9,000 with bank transfer".
+#: includes/class-contado-cuotas-prices.php:34
+msgid "{price} with bank transfer"
+msgstr ""
+
+#: includes/class-contado-cuotas-prices.php:35
+msgid "Bank transfer discount"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:76
+msgid "Installments"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:78
+msgid "Shows how much each installment costs under the product price."
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:82
+msgid "Show installments"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:88
+msgid "Number of installments"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:99
+msgid "Interest (%)"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:100
+msgid "Total surcharge added to the price when paying in installments. Use 0 for interest-free installments."
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:112
+msgid "Minimum installment amount"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:113
+msgid "Fewer installments are shown when each one would be smaller than this amount. Use 0 for no minimum."
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:124
+msgid "Text (interest-free)"
+msgstr ""
+
+#. translators: Do not translate the placeholders in braces.
+#: includes/class-contado-cuotas-settings.php:126
+msgid "Placeholders: {count} number of installments, {amount} installment amount, {total} total."
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:133
+msgid "Text (with interest)"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:134
+msgid "Used when the interest is above 0. Same placeholders."
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:145
+msgid "Bank transfer price"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:147
+msgid "Shows the discounted price under the product price and applies the discount at checkout when the customer picks one of the selected payment methods."
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:151
+msgid "Enable transfer discount"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:157
+msgid "Discount (%)"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:168
+msgid "Payment methods that get the discount"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:169
+msgid "Usually \"Direct bank transfer\". You can add others, such as cash on delivery."
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:178
+msgid "Text under the price"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:179
+msgid "Placeholders: {price} discounted price, {percent} discount."
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:186
+msgid "Discount label at checkout"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:193
+msgid "Discount shipping too"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:194
+msgid "Apply the percentage to the shipping cost as well as the products."
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:204
+msgid "Where to show"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:209
+msgid "Show on"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:210
+msgid "Product pages"
+msgstr ""
+
+#: includes/class-contado-cuotas-settings.php:217
+msgid "Shop, category and other product lists"
+msgstr ""
